@@ -1,0 +1,379 @@
+.nav_1{
+    width: 80%;
+    height: 110px;
+    background: red;
+    margin: -740px 300px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.nav_input{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px ;
+    font-size: 20px ;
+    border: none;
+}
+.nav_1 button{
+    width: 60px;
+    height: 30px;
+    background: white;
+    color: black;
+    border: none;
+    text-align: center;
+    font-size: 18px ;
+}
+.banner{
+    width: 80%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 780px 300px;
+    gap: 30px ;
+}
+.banner img{
+    width: 48%;
+    height: 100%;
+}
+.banner p{
+    font-size: 25px ;
+}
+.special-page{
+    width: 90%;
+    margin: 0 auto;
+    padding-bottom: 40px;
+}
+.rooms-banner{
+    margin-bottom: 500px ;
+}
+
+.terms-section{
+    width: 80%;
+    margin: 300px;
+    padding: 40px;
+    background: #f9f9f9;
+    margin-top: -650px;
+}
+
+.terms-section h2{
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.terms-intro{
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.terms-table{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.term-item{
+    display: flex;
+    gap: 30px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 20px;
+}
+
+.term-item:last-child{
+    border-bottom: none;
+}
+
+.term-label{
+    font-weight: bold;
+    font-size: 18px;
+    min-width: 150px;
+    color: #333;
+}
+
+.term-value{
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+    flex: 1;
+}
+
+.cancellation-section{
+    width: 80%;
+    margin: 50px auto;
+    padding: 40px;
+    background: white;
+    margin-top: -250px;
+}
+
+.cancellation-section h2{
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.cancellation-section p{
+    font-size: 16px;
+    color: #333;
+    line-height: 1.8;
+}
+
+.footer{
+    width: 100%;
+    background: #1a1a1a;
+    color: white;
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+.footer-content{
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer-content p{
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.instagram-icon{
+    font-size: 30px;
+    color: #e84393;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.instagram-icon:hover{
+    transform: scale(1.2);
+}
+
+.rooms-banner{
+    padding: 40px;
+    background: white;
+    margin-top: 20px;
+}
+
+.breadcrumb{
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.breadcrumb a{
+    color: #e74c3c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.breadcrumb a:hover{
+    text-decoration: underline;
+}
+
+.rooms-banner h1{
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.rooms-banner p{
+    font-size: 16px;
+    color: #333;
+    line-height: 1.8;
+    max-width: 800px;
+}
+
+.special-offer{
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 40px;
+    width: 90%;
+    margin: 0 auto 60px;
+    padding: 40px 0;
+    align-items: center;
+}
+
+.special-image img{
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.special-details h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #111;
+}
+
+.special-intro{
+    font-size: 18px;
+    margin-bottom: 18px;
+    color: #444;
+}
+
+.special-offer p{
+    font-size: 16px;
+    color: #444;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.special-offer ul{
+    margin: 0 0 24px 18px;
+    color: #444;
+    line-height: 1.8;
+}
+
+.special-offer li{
+    margin-bottom: 10px;
+}
+
+.special-note{
+    font-size: 15px;
+    color: #222;
+    font-weight: 600;
+    margin-bottom: 28px;
+}
+
+.special-book-btn{
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 16px 36px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.25s ease;
+}
+
+.special-book-btn:hover{
+    background: #c0392b;
+}
+
+.rooms-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 40px;
+    width: 75%;
+    margin: 120px 0 40px auto;
+    background: #f5f5f5;
+}
+
+.room-card{
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.room-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.bestseller-badge{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #1abc9c;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 12px;
+    z-index: 10;
+}
+
+.room-image{
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.room-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.room-amenities{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    display: flex;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.room-card h3{
+    color: #e74c3c;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 20px 20px 10px;
+    text-align: center;
+    line-height: 1.4;
+}
+
+.room-details{
+    display: flex;
+    justify-content: space-around;
+    padding: 15px 20px;
+    font-size: 14px;
+    color: #666;
+    border-bottom: 1px solid #eee;
+}
+
+.room-details span{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.check-price-btn{
+    width: 100%;
+    padding: 15px;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.check-price-btn:hover{
+    background: #c0392b;
+}
+
+@media (max-width: 1024px) {
+    .rooms-container{
+        grid-template-columns: repeat(2, 1fr);
+        width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+    .rooms-container{
+        grid-template-columns: 1fr;
+        width: 95%;
+    }
+}
+
+
+
+
